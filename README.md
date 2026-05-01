@@ -1,0 +1,1 @@
+The goal of this project is to analyze drinking water access trends in Sub-Saharan Africa using the JMP Household Drinking Water dataset, and evaluate how access to drinking water has changed over time and compare differences between countries in the Sub-Saharan region. 
